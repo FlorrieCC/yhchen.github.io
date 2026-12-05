@@ -27,3 +27,19 @@ h3 { margin: 0 0 5px; font-size: 16px; line-height: 1.55; font-weight: 700; }
   section { margin-top: 29px; }
   .publications { padding-left: 18px; }
 }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.gate-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.gate-card { width: min(100%, 400px); background: #fff; padding: 36px 32px; border: 1px solid #ddd; }
+.gate-card h1 { font-size: 22px; margin: 0 0 10px; }
+.gate-desc { color: #555; font-size: 15px; margin-bottom: 18px; }
+.gate-form { display: flex; gap: 8px; }
+.gate-form input { flex: 1; min-width: 0; padding: 9px 12px; font: inherit; font-size: 15px; color: #202020; border: 1px solid #bbb; background: #fff; }
+.gate-form input:focus { outline: 2px solid #0645ad; outline-offset: 1px; border-color: #0645ad; }
+.gate-form button { padding: 9px 16px; font: inherit; font-size: 15px; color: #fff; background: #202020; border: 1px solid #202020; cursor: pointer; }
+.gate-form button:hover:not(:disabled) { background: #3a3a3a; }
+.gate-form button:disabled { opacity: 0.65; cursor: default; }
+.gate-error { min-height: 1.4em; margin-top: 12px; font-size: 14px; color: #b00020; }
+@media (max-width: 480px) {
+  .gate-card { padding: 28px 20px; border: 0; }
+  .gate-form { flex-direction: column; }
+}
